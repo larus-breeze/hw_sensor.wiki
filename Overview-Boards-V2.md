@@ -2,8 +2,8 @@
 
 | Boardnumber | Location          | M9N GNSS | IMU         | static pressure | dynamic pressure | comment                                      |
 |-------------|-------------------|----------|-------------|-----------------|------------------|----------------------------------------------|
-| 1           | Klaus             | ?        | ?           | ?               | ?                |                                              |
-| 2           | Klaus             | ?        | ?           | ?               | ?                |                                              |
+| 1           | Klaus             | yes      | yes         | yes             | yes              |                                              |
+| 2           | Klaus             | no       | yes         | yes             | yes              |                                              |
 | 3           | Florian -> Max    | yes      | yes         | yes             | yes              |                                              |
 | 4           | Florian -> Max    | no       | no          | no              | no               |                                              |
 | 5           | Florian           | no       | yes         | yes             | yes              |                                              |
