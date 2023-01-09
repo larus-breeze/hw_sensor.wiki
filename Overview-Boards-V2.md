@@ -2,10 +2,10 @@
 
 | Boardnumber | Location          | M9N GNSS | IMU         | static pressure | dynamic pressure | comment                                      |
 |-------------|-------------------|----------|-------------|-----------------|------------------|----------------------------------------------|
-| 1           | Klaus             | yes      | yes         | yes             | yes              |      lab tests at home                                        |
-| 2           | Klaus             | no       | yes         | yes             | yes              |      field-test ASK21 D-9181                                        |
+| 1           | Klaus             | yes      | yes         | yes             | yes              |      lab tests at home                       |
+| 2           | Klaus             | no       | yes         | yes             | yes              |      field-test ASK21 D-9181                 |
 | 3           | Florian -> Max    | yes      | yes         | yes             | yes              |                                              |
-| 4           | Florian -> Max    | no       | no          | no              | no               |                                              |
+| 4           | Florian -> Max    | no       | yes         | yes             | yes              |                                              |
 | 5           | Florian           | no       | yes         | yes             | yes              |                                              |
 | 6           | Florian           | no       | (yes) later | (yes) later     | (yes) later      | powersupply testing -> completion afterwards |
 | 7           | Florian -> Stefan | yes      | yes         | yes             | yes              |                                              |
