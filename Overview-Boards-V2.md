@@ -33,6 +33,7 @@ This section provides an overview over which modifictions are applied to the pro
 ## Mod 1 CANBus
 
 Pins of the CAN connector were swapped in V2 to get the differential signal on a single twisted pair in a standard Ethernet cable. This Mod revereses this modification such that the sensor is compatible with "old" hardware
+![grafik](https://user-images.githubusercontent.com/7151521/215293891-fd74481d-a79c-45f0-a95f-976af096221b.png)
 
 ## Powersupply measurements prior soldering 
 ### Voltagemeasurements by simple Multimeter Voltcraft VC140
