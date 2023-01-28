@@ -34,7 +34,56 @@ This section provides an overview over which modifictions are applied to the pro
 
 Pins of the CAN connector were swapped in V2 to get the differential signal on a single twisted pair in a standard Ethernet cable. This Mod revereses this modification such that the sensor is compatible with "old" hardware
 
-## Debug Output V2
+## Powersupply measurements prior soldering 
+### Voltagemeasurements by simple Multimeter Voltcraft VC140
+| Supply        | VDC = 10V | VDC = 10V | VDC = 10V | VDC = 10V | VDC = 18V | VDC = 18V | VDC = 18V | VDC = 18V | USB ESP       | USB STM32     | USB GPS       |
+|---------------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|---------------|---------------|---------------|
+| measured Rail | +5V       | +3V3      | +3V3A     | 3.3VA_IN  | +5V       | +3V3      | +3V3A     | 3.3VA_IN  | USB_BOOST_PWR | USB_BOOST_PWR | USB_BOOST_PWR |
+| 1             |           |           |           |           |           |           |           |           |               |               |               |
+| 2             |           |           |           |           |           |           |           |           |               |               |               |
+| 3             | 4.97      | 3.28      | 3.28      | 4.32      | 4.97      | 3.28      | 3.28      | 4.32      | 13.41         | 13.40         | 13.41         |
+| 4             | 4.95      | 3.26      | 3.28      | 4.30      | 4.95      | 3.26      | 3.28      | 4.30      | 13.44         | 13.44         | 13.44         |
+| 5             | 4.97      | 3.24      | 3.28      | 4.32      | 4.97      | 3.24      | 3.29      | 4.32      | 13.44         | 13.44         | 13.44         |
+| 6             | 4.94      | 3.28      | 3.27      | 4.29      | 4.94      | 3.28      | 3.29      | 4.29      | 13.41         | 13.41         | 13.42         |
+| 7             | 4.95      | 3.28      | 3.27      | 4.30      | 4.95      | 3.28      | 3.27      | 4.31      | 13.44         | 13.44         | 13.44         |
+| 8             | 4.95      | 3.28      | 3.28      | 4.31      | 4.95      | 3.28      | 3.29      | 4.31      | 13.41         | 13.41         | 13.41         |
+| 9             | 4.94      | 3.27      | 3.28      | 4.30      | 4.94      | 3.27      | 3.28      | 4.30      | 13.33         | 13.33         | 13.33         |
+| 10            | 4.97      | 3.27      | 3.28      | 4.32      | 4.97      | 3.27      | 3.28      | 4.32      | 13.32         | 13.32         | 13.32         |
+### Noise p-p measurements by KS EDU1002G
+Short ciruit noise of KS EDU1002 ~ Vpp 4-5mV -> Noise in 3V3A rail below noise of the measurement device
+
+| Supply        | VDC = 10V    | VDC = 10V     | VDC = 10V      | USB GPS                |
+|---------------|--------------|---------------|----------------|------------------------|
+| measured Rail | +5V (Vpp mV) | +3V3 (Vpp mV) | +3V3A (Vpp mV) | USB_BOOST_PWR (Vpp mv) |
+| 1             |              |               |                |                        |
+| 2             |              |               |                |                        |
+| 3             | 22           | 10            | 4              | 11                     |
+| 4             | 22           | 11            | 5              | 12                     |
+| 5             | 21           | 10            | 4              | 14                     |
+| 6             | 28           | 11            | 5              | 12                     |
+| 7             | 22           | 11            | 4              | 13                     |
+| 8             | 27           | 11            | 5              | 13                     |
+| 9             | 21           | 11            | 4              | 18                     |
+| 10            | 22           | 10            | 4              | 15                     |
+
+### Current consumtion measured by Junsi DX8
+
+| Supply        | VDC = 10V    | VDC = 10V     | VDC = 10V      | USB GPS                |
+|---------------|--------------|---------------|----------------|------------------------|
+| measured Rail | +5V (Vpp mV) | +3V3 (Vpp mV) | +3V3A (Vpp mV) | USB_BOOST_PWR (Vpp mv) |
+| 1             |              |               |                |                        |
+| 2             |              |               |                |                        |
+| 3             | 22           | 10            | 4              | 11                     |
+| 4             | 22           | 11            | 5              | 12                     |
+| 5             | 21           | 10            | 4              | 14                     |
+| 6             | 28           | 11            | 5              | 12                     |
+| 7             | 22           | 11            | 4              | 13                     |
+| 8             | 27           | 11            | 5              | 13                     |
+| 9             | 21           | 11            | 4              | 18                     |
+| 10            | 22           | 10            | 4              | 15                     |
+
+
+## Debug Output V2 nach Programmierung
 ### 3
 Sensor ID = 063b7616
 acc   -0.23	0.01	-9.59	
